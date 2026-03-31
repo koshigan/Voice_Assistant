@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Environment (KEEP SECRETS OUT OF GIT)
+.env
+.env.*
+
+# Node
+node_modules/
+dist/
+build/
+mobile-ai-app/node_modules/
+mobile-ai-app/dist/
