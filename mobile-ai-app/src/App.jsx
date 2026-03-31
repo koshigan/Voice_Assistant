@@ -2,7 +2,9 @@ import { useState, useRef, useEffect } from 'react';
 import './App.css';
 
 // Get backend URL from env variable (Vercel) or fallback to local IP
-const BACKEND_URL = import.meta.env.VITE_API_URL || `http://${window.location.hostname}:8000/api/chat`;
+const BACKEND_URL = import.meta.env.PROD 
+  ? 'https://voice-assistant-jpdd.onrender.com/api/chat'
+  : `http://${window.location.hostname}:8000/api/chat`;
 
 function App() {
   const [messages, setMessages] = useState([
